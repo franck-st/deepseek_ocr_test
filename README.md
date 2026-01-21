@@ -10,6 +10,13 @@ Cette application permet de tester les capacités OCR (Optical Character Recogni
 - Python 3.7 ou supérieur
 - Une clé API DeepSeek (obtenue sur [DeepSeek Platform](https://platform.deepseek.com))
 
+## Démo Rapide
+
+Pour voir une démonstration de l'application sans clé API :
+```bash
+python demo.py
+```
+
 ## Installation
 
 1. Clonez ce dépôt :
