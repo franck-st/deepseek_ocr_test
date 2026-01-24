@@ -10,7 +10,7 @@ load_dotenv()
 MODELE = os.getenv("MODELE_OCR", "deepseek-ocr")
 
 
-def lire_image(chemin, demande="Free OCR."):
+def lire_image(chemin, demande="\nExtract the text in the image."):
     # On envoie l'image au modèle local et on mesure le temps.
     debut = time.perf_counter()
     reponse = ollama.generate(model=MODELE, prompt=demande, images=[str(chemin)])
