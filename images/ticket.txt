@@ -1,0 +1,9 @@
+BOULANGERIE EXEMPLE
+1 baguette          1,30 €
+2 croissants        2,60 €
+1 café              2,00 €
+TOTAL               5,90 €
+TVA 10 %            0,54 €
+ESPÈCES            10,00 €
+RENDU               4,10 €
+MERCI !

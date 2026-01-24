@@ -1,0 +1,3 @@
+Colonne gauche     Colonne droite
+Premier point      Troisième point
+Deuxième point     Quatrième point

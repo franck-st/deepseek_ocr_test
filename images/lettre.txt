@@ -1,0 +1,11 @@
+Objet : essai OCR
+
+Bonjour,
+
+Cette lettre sert à tester la lecture
+d'un document simple avec DeepSeek-OCR.
+
+Merci pour votre attention.
+
+Cordialement,
+L'équipe Exemple
