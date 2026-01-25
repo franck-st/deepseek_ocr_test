@@ -1,0 +1,56 @@
+{
+  "bruitee": {
+    "deepseek_cer": 0.0,
+    "tesseract_cer": 0.0,
+    "deepseek_duree": 11.05,
+    "tesseract_duree": 0.3
+  },
+  "deux_colonnes": {
+    "deepseek_cer": 0.3778,
+    "tesseract_cer": 0.0,
+    "deepseek_duree": 21.81,
+    "tesseract_duree": 0.31
+  },
+  "exemple": {
+    "deepseek_cer": 0.0,
+    "tesseract_cer": 0.0,
+    "deepseek_duree": 1.57,
+    "tesseract_duree": 0.29
+  },
+  "facture": {
+    "deepseek_cer": 0.0,
+    "tesseract_cer": 0.0,
+    "deepseek_duree": 3.57,
+    "tesseract_duree": 0.32
+  },
+  "floue": {
+    "deepseek_cer": 0.0,
+    "tesseract_cer": 0.0,
+    "deepseek_duree": 11.88,
+    "tesseract_duree": 0.29
+  },
+  "lettre": {
+    "deepseek_cer": 0.0,
+    "tesseract_cer": 0.0,
+    "deepseek_duree": 36.33,
+    "tesseract_duree": 0.35
+  },
+  "manuscrite": {
+    "deepseek_cer": 0.0,
+    "tesseract_cer": 0.0444,
+    "deepseek_duree": 11.86,
+    "tesseract_duree": 0.28
+  },
+  "penchee": {
+    "deepseek_cer": 0.0,
+    "tesseract_cer": 0.7308,
+    "deepseek_duree": 35.78,
+    "tesseract_duree": 0.31
+  },
+  "ticket": {
+    "deepseek_cer": 0.0,
+    "tesseract_cer": 0.0073,
+    "deepseek_duree": 31.27,
+    "tesseract_duree": 0.34
+  }
+}

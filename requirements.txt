@@ -2,3 +2,4 @@ ollama==0.6.1
 pillow==12.1.0
 python-dotenv==1.2.1
 rapidfuzz==3.14.3
+pytesseract==0.3.13
