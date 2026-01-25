@@ -1,0 +1,7 @@
+FACTURE 2026-001
+Client : Exemple SARL
+
+Article              Qté    Prix
+Cahier               2      6,00 €
+Stylo                3      2,50 €
+Total                       19,50 €
