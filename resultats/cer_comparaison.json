@@ -1,4 +1,8 @@
 {
+  "bruitee": {
+    "brut": 0.0192,
+    "corrige": 0.0
+  },
   "deux_colonnes": {
     "brut": 0.4951,
     "corrige": 0.3778
@@ -11,8 +15,20 @@
     "brut": 0.5562,
     "corrige": 0.0
   },
+  "floue": {
+    "brut": 0.0192,
+    "corrige": 0.0
+  },
   "lettre": {
     "brut": 0.0,
+    "corrige": 0.0
+  },
+  "manuscrite": {
+    "brut": 0.0,
+    "corrige": 0.0
+  },
+  "penchee": {
+    "brut": 0.0192,
     "corrige": 0.0
   },
   "ticket": {

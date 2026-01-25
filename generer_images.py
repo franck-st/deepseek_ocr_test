@@ -1,6 +1,7 @@
+import random
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 DOSSIER = Path("images")
 POLICE = "C:/Windows/Fonts/arial.ttf"
@@ -113,6 +114,45 @@ def creer_deux_colonnes():
     enregistrer(image, "deux_colonnes", texte)
 
 
+def image_avec_texte(texte, taille=42, chemin_police=POLICE):
+    image = Image.new("RGB", (1200, 400), "white")
+    dessin = ImageDraw.Draw(image)
+    fonte = ImageFont.truetype(chemin_police, taille)
+    dessin.multiline_text((60, 60), texte, font=fonte, fill="black", spacing=16)
+    return image
+
+
+def creer_penchee():
+    texte = "Le chat dort sur le tapis.\nIl fait beau aujourd'hui."
+    image = image_avec_texte(texte).rotate(8, expand=True, fillcolor="white")
+    enregistrer(image, "penchee", texte)
+
+
+def creer_floue():
+    texte = "Le chat dort sur le tapis.\nIl fait beau aujourd'hui."
+    image = image_avec_texte(texte).filter(ImageFilter.GaussianBlur(1.5))
+    enregistrer(image, "floue", texte)
+
+
+def creer_bruitee():
+    texte = "Le chat dort sur le tapis.\nIl fait beau aujourd'hui."
+    image = image_avec_texte(texte)
+    alea = random.Random(12)
+    pixels = image.load()
+    # On ajoute 1 % de pixels noirs ou blancs, toujours avec la même graine.
+    for y in range(image.height):
+        for x in range(image.width):
+            if alea.random() < 0.01:
+                pixels[x, y] = (0, 0, 0) if alea.random() < 0.5 else (255, 255, 255)
+    enregistrer(image, "bruitee", texte)
+
+
+def creer_manuscrite():
+    texte = "Bonjour,\nCeci est un essai manuscrit.\nMerci !"
+    image = image_avec_texte(texte, 46, "C:/Windows/Fonts/Inkfree.ttf")
+    enregistrer(image, "manuscrite", texte)
+
+
 if __name__ == "__main__":
     DOSSIER.mkdir(exist_ok=True)
     creer_exemple()
@@ -120,4 +160,8 @@ if __name__ == "__main__":
     creer_facture()
     creer_ticket()
     creer_deux_colonnes()
-    print("5 images et leurs textes attendus ont été créés dans images/.")
+    creer_penchee()
+    creer_floue()
+    creer_bruitee()
+    creer_manuscrite()
+    print("9 images et leurs textes attendus ont été créés dans images/.")
