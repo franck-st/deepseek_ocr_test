@@ -23,12 +23,24 @@ def lire_boites(texte):
     return boites
 
 
+def en_pixels(coordonnees, largeur, hauteur):
+    # On ramène les coordonnées 0-999 aux dimensions de l'image.
+    x1, y1, x2, y2 = coordonnees
+    return (
+        round(x1 * largeur / 999),
+        round(y1 * hauteur / 999),
+        round(x2 * largeur / 999),
+        round(y2 * hauteur / 999),
+    )
+
+
 def dessiner_boites(chemin, boites):
     with Image.open(chemin) as source:
         image = source.convert("RGB")
     dessin = ImageDraw.Draw(image)
-    for etiquette, (x1, y1, x2, y2) in boites:
-        # On utilise les coordonnées telles quelles pour ce premier essai.
+    largeur, hauteur = image.size
+    for etiquette, coordonnees in boites:
+        x1, y1, x2, y2 = en_pixels(coordonnees, largeur, hauteur)
         dessin.rectangle((x1, y1, x2, y2), outline="red", width=2)
         dessin.text((x1, y1), etiquette, fill="red")
     return image
