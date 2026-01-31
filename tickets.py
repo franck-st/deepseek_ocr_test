@@ -6,9 +6,13 @@ from pathlib import Path
 
 
 def extraire_total(texte):
-    # On prend simplement le premier montant du ticket.
-    montants = re.findall(r"\d+,\d{2}\s*€", texte)
-    return montants[0] if montants else ""
+    # On cherche la ligne TOTAL pour ignorer les articles, la TVA et le rendu.
+    for ligne in texte.splitlines():
+        if ligne.strip().upper().startswith("TOTAL"):
+            montants = re.findall(r"\d+,\d{2}\s*€", ligne)
+            if montants:
+                return montants[0]
+    return ""
 
 
 def analyser_ticket(texte):
