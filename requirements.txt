@@ -4,3 +4,4 @@ python-dotenv==1.2.1
 rapidfuzz==3.14.3
 pytesseract==0.3.13
 pymupdf==1.26.7
+gradio==6.3.0
